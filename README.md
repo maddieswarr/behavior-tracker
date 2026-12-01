@@ -1,6 +1,15 @@
 # behavior-tracker
 
-Shiny dashboard for daily behavior counts stored in a Google Sheet.
+Shiny dashboard to track daily behavior counts stored in a Google Sheet with the following structure:
+
+data.frame(
+  Date = as.Date(character()),
+  Behavior1 = integer(),
+  Behavior2 = integer(),
+  Behavior3 = integer(),
+  Behavior4 = integer(),
+  ...
+)
 
 ```r
 # local development
