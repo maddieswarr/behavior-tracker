@@ -6,6 +6,6 @@
 #' @return A Shiny app object.
 #' @export
 run_app <- function() {
-  gs4_deauth()
-  shinyApp(ui = app_ui(), server = app_server)
+  googlesheets4::gs4_deauth()
+  shiny::shinyApp(ui = app_ui(), server = app_server)
 }
