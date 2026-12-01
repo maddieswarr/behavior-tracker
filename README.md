@@ -2,6 +2,7 @@
 
 Shiny dashboard to track daily behavior counts stored in a Google Sheet with the following structure:
 
+```r
 data.frame(
   Date = as.Date(character()),
   Behavior1 = integer(),
@@ -10,6 +11,7 @@ data.frame(
   Behavior4 = integer(),
   ...
 )
+```
 
 ```r
 # local development
