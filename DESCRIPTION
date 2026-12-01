@@ -1,0 +1,19 @@
+Package: behaviortracker
+Title: Behavior Tracking Dashboard
+Version: 0.1.0
+Authors@R: person("Madeline", "Swarr", email = "madelineswarr@gmail.com", role = c("aut", "cre"))
+Description: A 'shiny' dashboard that reads daily behavior counts from a
+    Google Sheet and plots them with an optional rolling-average trend line.
+License: GPL (>= 3)
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports:
+    shiny,
+    bslib,
+    googlesheets4,
+    dplyr,
+    tidyr,
+    lubridate,
+    plotly,
+    htmlwidgets,
+    RColorBrewer
