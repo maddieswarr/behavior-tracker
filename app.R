@@ -10,4 +10,4 @@ if (FALSE) {
   library(RColorBrewer)
 }
 
-run_app()
+behaviortracker::run_app()
