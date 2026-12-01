@@ -1,4 +1,4 @@
-# behaviortracker
+# behavior-tracker
 
 Shiny dashboard for daily behavior counts stored in a Google Sheet.
 
