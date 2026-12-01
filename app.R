@@ -1,6 +1,6 @@
 # Entry point for Posit Connect Cloud.
 # Loads the package from source (no install needed), then launches the app.
-pkgload::load_all(export_all = FALSE, helpers = FALSE, attach_helpers = FALSE)
+pkgload::load_all(export_all = FALSE, helpers = FALSE)
 
 # Dependency hints so rsconnect::writeManifest() records every package the app
 # needs. This block never runs.
